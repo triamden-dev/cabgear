@@ -222,10 +222,11 @@ def page(slug, title, desc, body, current=None):
 <main>
 {body}
 {shop_strip(slug)}
+<section class="mai-strip"><div class="wrap"><p><strong>Have questions?</strong> Chat with Mai, TriAmden Marketing's AI assistant, in Messenger.</p><a class="mai-btn" href="https://m.me/TriAmdenMarketing" target="_blank" rel="noopener">Chat with Mai</a></div></section>
 </main>
 <footer class="footer"><div class="wrap">
   <p style="margin:0">{FOOTER_SHORT} {AMAZON_TERMS}</p>
-  <nav aria-label="Footer"><a href="privacy.html">Privacy</a><a href="contact.html">Contact</a><a href="about.html">About</a><a href="{FB_URL}" target="_blank" rel="noopener me">Facebook</a><a href="{IG_URL}" target="_blank" rel="noopener me">Instagram</a><a href="{YT_URL}" target="_blank" rel="noopener me">YouTube</a></nav>
+  <nav aria-label="Footer"><a href="https://m.me/TriAmdenMarketing" target="_blank" rel="noopener">Chat with Mai</a><a href="privacy.html">Privacy</a><a href="contact.html">Contact</a><a href="about.html">About</a><a href="{FB_URL}" target="_blank" rel="noopener me">Facebook</a><a href="{IG_URL}" target="_blank" rel="noopener me">Instagram</a><a href="{YT_URL}" target="_blank" rel="noopener me">YouTube</a></nav>
   <p style="margin:0">© 2026 TriAmden Marketing. Cab Gear is written for professional drivers by a working CDL-A driver.</p>
 </div></footer>
 </body>
@@ -798,6 +799,7 @@ def build():
         shutil.copy(os.path.join(ROOT, "meals-microwave.jpg"), d)
         shutil.copy(os.path.join(ROOT, "protein-snacks.jpg"), d)
         shutil.copy(os.path.join(ROOT, "epu-panel.jpg"), d)
+        shutil.copy(os.path.join(ROOT, "gift-guide.jpg"), d)
         for f in os.listdir(ROOT):
             if f.startswith("about-") and f.endswith(".jpg"): shutil.copy(os.path.join(ROOT, f), d)
         if os.path.exists(os.path.join(ROOT, "logo.png")): shutil.copy(os.path.join(ROOT, "logo.png"), d)

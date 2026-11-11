@@ -148,3 +148,7 @@ ART["protein-snacks-for-truck-drivers.html"] = ('<img class="art art-photo" src=
 ART["epu-vs-idling.html"] = ('<img class="art art-photo" src="epu-panel.jpg" '
     'alt="An EPU control panel glowing on the wall of a dark truck sleeper beside the bunk" '
     'width="1118" height="1024" loading="lazy">')
+
+ART["gifts-for-truck-drivers.html"] = ('<img class="art art-photo" src="gift-guide.jpg" '
+    'alt="Six TriAmden trucker designs: Dear EPU mug and 40oz tumbler, I Don\'t Cook I Reheat tumbler, My Office Has 18 Wheels mug, My Patience Has an HOS Limit tumbler and My Cab Is Cleaner Than Your Office tumbler" '
+    'width="1600" height="900" loading="lazy">')
