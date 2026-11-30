@@ -86,7 +86,6 @@ MUGS = {
  "living-life-one-load-at-a-time": ("Living Life One Load at a Time", "4606524484/living-life-one-load-at-a-time-mug-funny"),
  "heavy-hauls-lighter-me": ("Heavy Hauls. Lighter Me.", "4606505299/heavy-hauls-lighter-me-mug-funny-trucker"),
  "shakes-bars-and-diesel": ("Shakes, Bars & Diesel", "4606525576/shakes-bars-and-diesel-mug-funny-trucker"),
- "shaking-my-way-across-america": ("Shaking My Way Across America", "4606526318/shaking-my-way-across-america-mug-funny"),
  "and-im-cute-too": ("And I'm Cute Too", "4606526978/and-im-cute-too-mug-funny-trucker-coffee"),
  "whats-your-position": ("What's Your Position?", "4606507803/whats-your-position-mug-funny-trucker"),
 }
@@ -96,6 +95,7 @@ TUMBLERS = {
  "my-office-has-18-wheels-truck": ("My Office Has 18 Wheels", "4606550113/my-office-has-18-wheels-tumbler-truck"),
  "my-patience-has-an-hos-limit": ("My Patience Has an HOS Limit", "4606876567/my-patience-has-an-hos-limit-tumbler"),
  "my-cab-is-cleaner-than-your-office": ("My Cab Is Cleaner Than Your Office", "4606898790/my-cab-is-cleaner-than-your-office"),
+ "shaking-my-way-across-america": ("Shaking My Way Across America", "4628871570/shaking-my-way-across-america-tumbler"),
 }
 TUMBLERS40 = {
  "epu-dear-epu-let-me-sleep": ("Dear EPU, Please Let Me Sleep", "4606909484/dear-epu-please-let-me-sleep-40oz"),
@@ -109,7 +109,7 @@ PAGE_MUGS = {
  "epu-vs-idling.html": ("Mugs and tumblers for every driver your EPU has woken up", ["epu-dear-epu-let-me-sleep", "x:epu-dear-epu-let-me-sleep", "epu-every-peaceful-unrest", "epu-exhausted-pissed-unrested"]),
  "how-i-eat-on-the-road.html": ("For the cab kitchen", ["i-dont-cook-i-reheat", "t:i-dont-cook-i-reheat", "x:i-dont-cook-i-reheat", "my-kitchen-travels-at-65-mph"]),
  "cab-organization-zones.html": ("For the organized cab", ["a-place-for-everything", "organized-chaos-is-still-chaos", "my-cab-is-cleaner-than-your-office"]),
- "protein-snacks-for-truck-drivers.html": ("For drivers eating clean on the road", ["shakes-bars-and-diesel", "shaking-my-way-across-america", "heavy-hauls-lighter-me"]),
+ "protein-snacks-for-truck-drivers.html": ("For drivers eating clean on the road", ["shakes-bars-and-diesel", "t:shaking-my-way-across-america", "heavy-hauls-lighter-me"]),
  "cab-kitchen-clutter-guide.html": ("For drivers who keep a clean cab", ["my-cab-is-cleaner-than-your-office", "t:my-cab-is-cleaner-than-your-office", "x:my-cab-is-cleaner-than-your-office", "leaf-blower-clean-certified"]),
  "12v-lunch-box-hotlogic-vs-travelisimo.html": ("For the cab kitchen", ["i-dont-cook-i-reheat", "my-kitchen-travels-at-65-mph", "no-kettle-no-coffee-no-problem"]),
  "12v-fridge-buying-checklist.html": ("For the cab kitchen", ["my-kitchen-travels-at-65-mph", "i-dont-cook-i-reheat", "t:my-patience-has-an-hos-limit", "shakes-bars-and-diesel"]),
